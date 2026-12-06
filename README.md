@@ -116,7 +116,7 @@ for the same three astronauts: Ahmed = Ethan Cole (AST-001), Sara = Emily Carter
 
 | Member | Role |
 |---|---|
-| Marawan Soliman | Ground Control Dashboard (full-stack development), backend integration between the dashboard and mobile app, security, and system integration |
+| Marawan Soliman | Ground Control Dashboard (full-stack development), backend integration between the dashboard and mobile app, security |
 | Abdelrahman Elghandour | Initial backend development for the mobile app, security components, and system integration |
 | Alshimaa Elbhay | AI 1: Digital Twin (personal baselines, synthetic crew data) |
 | Menna Alashqar | AI 2: Risk Prediction (hybrid risk model), project research, dataset sourcing, data preparation and preprocessing |
